@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+The trigger and echo pins on the SFR04 sensor must be connected, and the output should be monitored using a serial receiver.
 
 ## How to test
 
-Explain how to use your project
+50 MHz oscillator, SFR04 sensor, and serial monitor.
 
 ## External hardware
 
